@@ -191,6 +191,7 @@
     "email": "root@rahacloud.com",
     "phone": "+34 662 34 55 49",
     "whatsapp": "34662345549",
+    "whatsappDisplay": "+34 662 34 55 49",
     "telegram": "raha_cloud",
     "address": "Barcelona y Teherán — con clientes en todo el mundo",
     "hours": "Lunes a viernes, 9:00-18:00 CET · 11:30-20:30 IRST",
@@ -240,8 +241,7 @@
     "companyPlaceholder": "Tu empresa",
     "message": "Mensaje",
     "messagePlaceholder": "Cuéntanos sobre tu proyecto...",
-    "send": "Enviar vía GitHub",
-    "sendViaEmail": "Enviar vía Email",
+    "send": "Enviar por email",
     "sending": "Enviando...",
     "sent": "¡Mensaje enviado!"
   },

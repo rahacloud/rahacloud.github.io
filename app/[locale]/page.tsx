@@ -479,7 +479,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   rel="noopener noreferrer"
                 >
                   <WhatsAppIcon />
-                  <bdi>{t('contact.phone')}</bdi>
+                  <bdi>{t('contact.whatsappDisplay')}</bdi>
                 </a>
               </div>
               <div className="contact-item">
