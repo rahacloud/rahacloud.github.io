@@ -16,27 +16,6 @@ export default function ContactForm() {
     message: '',
   });
 
-  const createGitHubIssue = () => {
-    const title = encodeURIComponent(`Contact: ${formData.name}`);
-    const body = encodeURIComponent(
-      `## Contact Form Submission
-
-**Name:** ${formData.name}
-**Email:** ${formData.email}
-**Company:** ${formData.company || 'Not provided'}
-
-## Message
-
-${formData.message}
-`
-    );
-
-    window.open(
-      `https://github.com/rahacloud/rahacloud.github.io/issues/new?title=${title}&body=${body}&labels=contact`,
-      '_blank'
-    );
-  };
-
   const sendViaEmail = () => {
     const subject = encodeURIComponent(`New inquiry from ${formData.name}`);
     const body = encodeURIComponent(
@@ -49,8 +28,9 @@ ${formData.message}
     e.preventDefault();
     setFormState('submitting');
 
-    // Try GitHub first, with email as fallback
-    createGitHubIssue();
+    // Email, not a GitHub issue: an issue in this public repository would
+    // publish the visitor's message, and most clients have no GitHub account.
+    sendViaEmail();
 
     setFormState('success');
     setTimeout(() => {
@@ -126,16 +106,6 @@ ${formData.message}
               {t('send')}
             </>
           )}
-        </button>
-        <button
-          type="button"
-          className="btn ghost"
-          onClick={sendViaEmail}
-          disabled={
-            formState === 'submitting' || !formData.name || !formData.email || !formData.message
-          }
-        >
-          {t('sendViaEmail')}
         </button>
       </div>
     </form>
