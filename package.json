@@ -14,12 +14,12 @@
     "check:fix": "biome check --write ."
   },
   "dependencies": {
-    "@fontsource-variable/fraunces": "^5.3.0",
-    "@fontsource-variable/geist": "^5.3.0",
-    "@fontsource-variable/geist-mono": "^5.3.0",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
     "gray-matter": "^4.0.3",
-    "next": "^16.4.6",
-    "next-intl": "^4.16.2",
+    "next": "^16.5.1",
+    "next-intl": "^4.17.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "rehype-highlight": "^7.0.2",
@@ -31,9 +31,9 @@
     "vazirmatn": "^33.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@next/bundle-analyzer": "^16.4.6",
-    "@types/node": "^26.6.11",
+    "@biomejs/biome": "^2.6.10",
+    "@next/bundle-analyzer": "^16.5.1",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "typescript": "^7.0.2"
