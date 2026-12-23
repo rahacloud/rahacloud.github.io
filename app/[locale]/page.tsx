@@ -263,21 +263,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             </div>
             <div className="squad-grid">
               <a
-                href="https://bitbarg.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="squad-card"
-              >
-                <Image
-                  src="/logos/bitbarg.jpg"
-                  alt={t('clients.bitbarg')}
-                  width={64}
-                  height={64}
-                  className="squad-logo"
-                />
-                <span className="squad-name">{t('clients.bitbarg')}</span>
-              </a>
-              <a
                 href="https://hatchup.capital/"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -306,51 +291,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   className="squad-logo squad-logo--padded"
                 />
                 <span className="squad-name">{t('clients.aveehealth')}</span>
-              </a>
-              <a
-                href="https://tala.land/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="squad-card"
-              >
-                <Image
-                  src="/logos/talaland.png"
-                  alt={t('clients.talaland')}
-                  width={64}
-                  height={64}
-                  className="squad-logo"
-                />
-                <span className="squad-name">{t('clients.talaland')}</span>
-              </a>
-              <a
-                href="https://www.azki.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="squad-card"
-              >
-                <Image
-                  src="/logos/azki.jpg"
-                  alt={t('clients.azki')}
-                  width={64}
-                  height={64}
-                  className="squad-logo"
-                />
-                <span className="squad-name">{t('clients.azki')}</span>
-              </a>
-              <a
-                href="https://solico-group.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="squad-card"
-              >
-                <Image
-                  src="/logos/solico.jpg"
-                  alt={t('clients.solico')}
-                  width={64}
-                  height={64}
-                  className="squad-logo"
-                />
-                <span className="squad-name">{t('clients.solico')}</span>
               </a>
             </div>
           </div>

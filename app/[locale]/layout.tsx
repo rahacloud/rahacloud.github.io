@@ -69,7 +69,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 const organizationData = {
   name: 'Raha Cloud',
   description:
-    'Infrastructure and DevOps solutions based on AWS, Hetzner, and Arvancloud to reduce operational overhead.',
+    'Infrastructure and DevOps solutions based on AWS and Hetzner to reduce operational overhead.',
   url: 'https://rahacloud.com',
   logo: 'https://rahacloud.com/logo.png',
   email: 'root@rahacloud.com',
@@ -79,17 +79,8 @@ const organizationData = {
       city: 'Barcelona',
       country: 'Spain',
     },
-    {
-      district: 'Tohid',
-      city: 'Tehran',
-      country: 'Iran',
-    },
   ],
-  areaServed: ['Spain', 'European Union', 'Iran', 'Middle East'],
-  identifiers: {
-    registrationNumber: '668767',
-    nationalId: '14015174107',
-  },
+  areaServed: ['Spain', 'European Union'],
   sameAs: ['https://github.com/rahacloud'],
 };
 
@@ -97,7 +88,7 @@ const servicesData = [
   {
     name: 'Cloud Infrastructure',
     description:
-      'Architecture and landing zones with security baselines and rollout plans on AWS, Hetzner, or Arvancloud.',
+      'Architecture and landing zones with security baselines and rollout plans on AWS or Hetzner.',
   },
   {
     name: 'DevOps & CI/CD',

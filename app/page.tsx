@@ -4,7 +4,7 @@ import { SITE_URL, verification } from '@/lib/metadata';
 
 const TITLE = 'Cloud Cost Optimization & DevOps Consulting | Raha Cloud';
 const DESCRIPTION =
-  'We cut cloud infrastructure costs by 40% on average with DevOps, Kubernetes and IaC on AWS, Hetzner and Arvancloud. Offices in Barcelona and Tehran.';
+  'We cut cloud infrastructure costs by 40% on average with DevOps, Kubernetes and IaC on AWS and Hetzner. Based in Barcelona.';
 
 const LOCALE_NAMES: Record<string, string> = {
   en: 'English',

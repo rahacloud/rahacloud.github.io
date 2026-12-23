@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Cloud Cost Optimization & DevOps Consulting | Raha Cloud",
-    "description": "We cut cloud infrastructure costs by 40% on average with DevOps, Kubernetes and IaC on AWS, Hetzner and Arvancloud. Offices in Barcelona and Tehran."
+    "description": "We cut cloud infrastructure costs by 40% on average with DevOps, Kubernetes and IaC on AWS and Hetzner. Based in Barcelona."
   },
   "brand": {
     "name": "Raha Cloud",
@@ -26,10 +26,10 @@
   "hero": {
     "eyebrow": "Company",
     "title": "Infrastructure that runs itself.",
-    "subtitle": "Raha Cloud helps teams reduce costs around maintaining and controlling infrastructure with DevOps solutions built on AWS, Hetzner, and Arvancloud.",
+    "subtitle": "Raha Cloud helps teams reduce costs around maintaining and controlling infrastructure with DevOps solutions built on AWS and Hetzner.",
     "ctaPrimary": "Let's build together",
     "ctaSecondary": "See services",
-    "note": "Branches in Barcelona & Tehran — serving clients worldwide",
+    "note": "Based in Barcelona — serving clients worldwide",
     "pillarsTitle": "Cloud Partners",
     "pillars": [
       {
@@ -39,14 +39,6 @@
       {
         "title": "Hetzner",
         "desc": "Cost-effective dedicated servers and cloud solutions."
-      },
-      {
-        "title": "Arvancloud",
-        "desc": "Regional CDN, cloud, and edge services for MENA."
-      },
-      {
-        "title": "Hamravesh",
-        "desc": "Iranian managed Kubernetes and PaaS infrastructure."
       }
     ]
   },
@@ -79,8 +71,8 @@
     "items": [
       {
         "title": "Cloud Infrastructure",
-        "desc": "Architecture and landing zones with security baselines and rollout plans on AWS, Hetzner, or Arvancloud.",
-        "tags": ["AWS", "Hetzner", "Arvancloud"]
+        "desc": "Architecture and landing zones with security baselines and rollout plans on AWS or Hetzner.",
+        "tags": ["AWS", "Hetzner"]
       },
       {
         "title": "DevOps & CI/CD",
@@ -141,19 +133,15 @@
       },
       {
         "title": "Media Company",
-        "desc": "Hybrid Hetzner + Arvancloud setup for video streaming.",
+        "desc": "Hybrid cloud setup for video streaming.",
         "result": "45% lower bandwidth costs"
       }
     ]
   },
   "clients": {
     "title": "Teams who trust Raha",
-    "bitbarg": "Bitbarg Online Exchange",
     "hatchup": "Hatchup Capital",
-    "aveehealth": "Avee Health Telemedicine",
-    "talaland": "Talaland",
-    "azki": "Azki Insurance Marketplace",
-    "solico": "Solico Group"
+    "aveehealth": "Avee Health Telemedicine"
   },
   "team": {
     "title": "Meet the Team",
@@ -193,25 +181,15 @@
     "whatsapp": "34662345549",
     "whatsappDisplay": "+34 662 34 55 49",
     "telegram": "raha_cloud",
-    "address": "Barcelona & Tehran — serving clients worldwide",
-    "hours": "Monday-Friday, 9:00-18:00 CET · 11:30-20:30 IRST",
+    "address": "Based in Barcelona — serving clients worldwide",
+    "hours": "Monday-Friday, 9:00-18:00 CET",
     "cta": "Schedule a call",
     "offices": [
       {
-        "label": "Barcelona Branch",
+        "label": "Barcelona",
         "city": "Barcelona, Spain",
         "region": "Europe",
         "status": "Registration in progress"
-      },
-      {
-        "label": "Tehran Branch",
-        "city": "Tehran, Iran",
-        "region": "Middle East",
-        "district": "Tohid",
-        "registrationNumber": "668767",
-        "nationalId": "14015174107",
-        "phone": "+982166572481",
-        "phoneDisplay": "+98 21 6657 2481"
       }
     ],
     "labels": {
@@ -221,7 +199,7 @@
       "telegram": "Telegram",
       "github": "GitHub",
       "location": "Location",
-      "offices": "Branches",
+      "offices": "Office",
       "district": "District",
       "registrationNumber": "Registration No.",
       "nationalId": "National ID",
@@ -252,7 +230,7 @@
   "pitch": {
     "nav": "Pitch deck",
     "metaTitle": "Pitch Deck | Raha Cloud",
-    "metaDescription": "Raha Cloud company overview — infrastructure and DevOps that reduce cost and operational overhead on AWS, Hetzner, and Arvancloud.",
+    "metaDescription": "Raha Cloud company overview — infrastructure and DevOps that reduce cost and operational overhead on AWS and Hetzner.",
     "cover": {
       "eyebrow": "Investor Overview",
       "title": "We make infrastructure invisible.",
@@ -285,7 +263,7 @@
     "vision": {
       "eyebrow": "Vision",
       "title": "Every team deserves infrastructure that runs itself.",
-      "body": "Cloud is splintering across global hyperscalers and regional providers, and the operational burden is exploding. We believe infrastructure should be an invisible utility — reliable, automated, and cheap by default. With branches in Spain and Iran, Raha is building the team that owns that layer for companies across Europe, the Middle East, and beyond.",
+      "body": "Cloud is splintering across global hyperscalers and regional providers, and the operational burden is exploding. We believe infrastructure should be an invisible utility — reliable, automated, and cheap by default. From Barcelona, Raha is building the team that owns that layer for companies across Europe and beyond.",
       "points": [
         "Multi-cloud is the new default, not the exception.",
         "Operations should be automated, not heroic.",
@@ -300,22 +278,15 @@
     "market": {
       "eyebrow": "Opportunity",
       "title": "A widening gap between cloud complexity and in-house skill.",
-      "body": "Every growing company adopts cloud faster than it can hire senior infrastructure talent. That gap is widest where global and regional providers must coexist — exactly the multi-cloud reality we specialize in. Our two branches put us on both sides of it.",
+      "body": "Every growing company adopts cloud faster than it can hire senior infrastructure talent. That gap is widest where global and regional providers must coexist — exactly the multi-cloud reality we specialize in.",
       "segments": [
         {
           "title": "Spain & EU",
-          "desc": "European startups and scale-ups consolidating onto AWS and Hetzner without hiring a full in-house platform team.",
-          "branch": "Barcelona branch"
+          "desc": "European startups and scale-ups consolidating onto AWS and Hetzner without hiring a full in-house platform team."
         },
         {
-          "title": "Iran",
-          "desc": "Companies bridging local providers like Arvancloud and Hamravesh with global infrastructure under tight constraints.",
-          "branch": "Tehran branch"
-        },
-        {
-          "title": "MENA & Global",
-          "desc": "Regional businesses scaling on AWS and edge providers, served from whichever branch fits their timezone and compliance needs.",
-          "branch": "Both branches"
+          "title": "Global",
+          "desc": "Companies scaling on AWS and edge providers outside the EU, served remotely from Barcelona."
         }
       ]
     },
@@ -347,15 +318,11 @@
       "items": [
         {
           "title": "Multi-cloud by default",
-          "desc": "We design across AWS, Hetzner, Arvancloud, and Hamravesh — placing each workload where it runs best and cheapest."
+          "desc": "We design across AWS, Hetzner, and regional providers — placing each workload where it runs best and cheapest."
         },
         {
           "title": "Automation first",
           "desc": "Everything as code: Terraform, Ansible, CI/CD, and GitOps so infrastructure is repeatable and self-healing."
-        },
-        {
-          "title": "Two branches, one team",
-          "desc": "Our registered Iranian company and our incoming Spanish branch let us contract, invoice, and support clients across the Middle East and Europe with local context and compliance."
         },
         {
           "title": "Cost-first engineering",

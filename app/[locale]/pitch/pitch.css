@@ -139,18 +139,6 @@ html {
   line-height: 1.55;
 }
 
-.pitch-card-tag {
-  justify-self: start;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--accent);
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  padding: 0.15rem 0.6rem;
-}
-
 /* Why grid */
 .pitch-why-grid {
   display: grid;
@@ -250,12 +238,17 @@ html {
   border-block-start: 1px solid var(--rule);
 }
 
+.pitch-trio--two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 @media (max-width: 760px) {
   .pitch-trio {
     grid-template-columns: 1fr;
   }
 }
 
+.pitch-trio .pitch-card:last-child,
 .pitch-trio .pitch-card:nth-child(3n) {
   border-inline-end: none;
 }

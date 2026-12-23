@@ -22,18 +22,12 @@ type TeamMember = {
   };
 };
 
-type MarketSegment = Pair & {
-  branch?: string;
-};
-
 const partnerLogos: Record<number, string> = {
   0: '/logos/aws.svg',
   1: '/logos/hetzner.svg',
-  2: '/logos/arvancloud.svg',
 };
 
 const clients = [
-  { key: 'bitbarg', href: 'https://bitbarg.com/', logo: '/logos/bitbarg.jpg', padded: false },
   { key: 'hatchup', href: 'https://hatchup.capital/', logo: '/logos/hatchup.jpg', padded: false },
   {
     key: 'aveehealth',
@@ -52,7 +46,7 @@ export default async function PitchPage({ params }: { params: Promise<{ locale: 
   const visionPoints = t.raw('pitch.vision.points') as string[];
   const problems = t.raw('pitch.problem.items') as Pair[];
   const services = t.raw('services.items') as Service[];
-  const marketSegments = t.raw('pitch.market.segments') as MarketSegment[];
+  const marketSegments = t.raw('pitch.market.segments') as Pair[];
   const stats = t.raw('stats') as Stat[];
   const projects = t.raw('projects.items') as Project[];
   const modelStreams = t.raw('pitch.model.streams') as Pair[];
@@ -168,12 +162,11 @@ export default async function PitchPage({ params }: { params: Promise<{ locale: 
             <h2 className="section-title">{t('pitch.market.title')}</h2>
             <p className="section-subtitle">{t('pitch.market.body')}</p>
           </div>
-          <div className="pitch-trio">
+          <div className="pitch-trio pitch-trio--two">
             {marketSegments.map((segment) => (
               <div key={segment.title} className="pitch-card">
                 <h3>{segment.title}</h3>
                 <p>{segment.desc}</p>
-                {segment.branch && <span className="pitch-card-tag">{segment.branch}</span>}
               </div>
             ))}
           </div>
